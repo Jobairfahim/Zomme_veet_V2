@@ -44,7 +44,6 @@ const WhyChooseUs = () => {
                 {feature.icon}
               </div>
               <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-              <p className="text-black">{feature.description}</p>
             </div>
           ))}
         </div>
