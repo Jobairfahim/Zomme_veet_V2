@@ -38,6 +38,7 @@ const Testimonial = () => {
   return (
     <section className="py-16 bg-white">
       <div className="max-w-[1440px] mx-auto px-4">
+
         {/* Section Title */}
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-black mb-2">What Pet Owners Are Saying</h2>
@@ -75,7 +76,7 @@ const Testimonial = () => {
                   className="w-16 h-16 rounded-full object-cover mr-4"
                 />
                 <div>
-                  <p className="font-medium">{item.petName}</p>
+                  <p className="font-medium text-black">{item.petName}</p>
                 </div>
               </div>
 
@@ -87,7 +88,7 @@ const Testimonial = () => {
                   className="w-12 h-12 rounded-full object-cover mr-4"
                 />
                 <div>
-                  <p className="font-medium">{item.reviewer}</p>
+                  <p className="font-medium text-black">{item.reviewer}</p>
                   <p className="text-sm text-black">{item.timeAgo}</p>
                 </div>
               </div>
@@ -97,7 +98,7 @@ const Testimonial = () => {
 
         {/* See All Reviews */}
         <div className="text-center">
-          <a href="#" className="text-primary font-medium hover:underline">
+          <a href="#" className="text-black font-medium hover:underline">
             See all reviews
           </a>
         </div>
